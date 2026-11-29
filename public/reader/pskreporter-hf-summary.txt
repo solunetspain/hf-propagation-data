@@ -1,6 +1,6 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-11-29T21:12:32.817744+00:00",
+  "generated_at": "2026-11-29T21:22:25.914650+00:00",
   "status": "ok",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
@@ -17,46 +17,60 @@
   "classification": "Observed reports after strict local post-filtering",
   "bands": {
     "80m": {
-      "report_count": 1,
-      "station_count": 2,
-      "route_count": 1,
+      "report_count": 2,
+      "station_count": 3,
+      "route_count": 2,
       "modes": {
-        "CW": 1
+        "CW": 2
       },
       "directions": {
-        "transmitted_from_IN91": 1
+        "transmitted_from_IN91": 2
       },
       "distance_km": {
-        "minimum": 1499.0,
-        "median": 1499.0,
-        "maximum": 1499.0
+        "minimum": 1350.9,
+        "median": 1477.8,
+        "maximum": 1604.7
       },
-      "latest_observation_utc": "2026-11-29T21:01:38+00:00"
+      "latest_observation_utc": "2026-11-29T21:21:11+00:00"
     }
   },
   "examples": [
     {
-      "timestamp_utc": "2026-11-29T21:01:38+00:00",
-      "frequency_hz": 3522600.0,
+      "timestamp_utc": "2026-11-29T21:21:11+00:00",
+      "frequency_hz": 3503600.0,
       "band": "80m",
       "mode": "CW",
       "direction": "transmitted_from_IN91",
       "local_scope": "regional_IN91",
-      "sender_callsign": "EA2K",
-      "sender_locator": "IN91MN",
-      "receiver_callsign": "DB0SLK",
-      "receiver_locator": "JO51TX",
-      "snr_db": "8",
-      "distance_km": 1499.0
+      "sender_callsign": "EA2KV",
+      "sender_locator": "IN91OQ76",
+      "receiver_callsign": "M9PSY",
+      "receiver_locator": "IO86HA",
+      "snr_db": "12",
+      "distance_km": 1604.7
+    },
+    {
+      "timestamp_utc": "2026-11-29T21:20:46+00:00",
+      "frequency_hz": 3503400.0,
+      "band": "80m",
+      "mode": "CW",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2KV",
+      "sender_locator": "IN91OQ76",
+      "receiver_callsign": "DL0PF",
+      "receiver_locator": "JN68RN",
+      "snr_db": "16",
+      "distance_km": 1350.9
     }
   ],
   "content_type": "text/xml; charset=utf-8",
   "http_attempts": 1,
-  "upstream_report_count": 1,
-  "accepted_report_count": 1,
+  "upstream_report_count": 2,
+  "accepted_report_count": 2,
   "scope_summary": {
     "exact_in91po_report_count": 0,
-    "regional_in91_report_count": 1,
+    "regional_in91_report_count": 2,
     "preferred_scope": "regional_IN91",
     "exact_in91po_bands": {}
   },
