@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T03:11:35.961534+00:00",
+  "generated_at": "2026-11-29T03:21:35.541072+00:00",
   "status": "ok",
   "errors": [
-    "AEMET rayos: HTTP Error 500: Internal Server Error"
+    "IN91PO: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
   "validation": {
     "model_response_received": true,
@@ -11,7 +11,8 @@
   },
   "points": {
     "IN91PO": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "Galicia": {
       "status": "ok"
@@ -36,7 +37,13 @@
     }
   },
   "aemet_lightning": {
-    "status": "error",
-    "error": "HTTPError: HTTP Error 500: Internal Server Error"
+    "status": "map_received",
+    "event_count": null,
+    "regional_event_counts": null,
+    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
+    "content_type": "image/gif;charset=ISO-8859-15",
+    "bytes": 9228,
+    "regional_validation": "pending",
+    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
 }
