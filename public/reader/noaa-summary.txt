@@ -1,10 +1,10 @@
 {
   "source": "NOAA/SWPC compact summary",
-  "generated_at": "2026-11-29T05:51:28.489550+00:00",
-  "status": "ok",
+  "generated_at": "2026-11-29T06:01:35.650822+00:00",
+  "status": "partial",
   "current": {
     "scales": {
-      "timestamp_utc": "2026-11-29T05:48:00+00:00",
+      "timestamp_utc": "2026-11-29T05:59:00+00:00",
       "R": {
         "Scale": "0",
         "Text": "none",
@@ -21,63 +21,55 @@
         "Text": "none"
       }
     },
-    "geomagnetic": {
-      "timestamp_utc": "2026-11-28T00:00:00+00:00",
-      "kp": 3.0,
-      "a_index": 22.0,
-      "a_index_source": "NOAA estimated planetary A",
-      "station_count": 8,
-      "classification": "official 3-hour planetary Kp; estimated planetary A"
-    },
     "geomagnetic_estimated_1m": {
-      "timestamp_utc": "2026-11-29T05:48:00+00:00",
-      "kp": 4.0,
-      "estimated_kp": 3.67,
-      "kp_code": "4M",
+      "timestamp_utc": "2026-11-29T05:57:00+00:00",
+      "kp": 3.0,
+      "estimated_kp": 3.33,
+      "kp_code": "3P",
       "classification": "estimated 1-minute Kp; auxiliary, not official 3-hour Kp"
     },
     "solar_wind": {
       "plasma": {
-        "timestamp_utc": "2026-11-29T05:46:00+00:00",
+        "timestamp_utc": "2026-11-29T05:55:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "density_p_cm3": 1.445,
-        "speed_km_s": 442.25,
-        "temperature_k": 109262.0
+        "density_p_cm3": 1.335,
+        "speed_km_s": 443.8,
+        "temperature_k": 110599.5
       },
       "magnetic_field": {
-        "timestamp_utc": "2026-11-29T05:47:00+00:00",
+        "timestamp_utc": "2026-11-29T05:57:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "bx_gsm_nt": -0.8,
-        "by_gsm_nt": 0.22,
-        "bz_gsm_nt": -0.375,
-        "bt_nt": 1.98
+        "bx_gsm_nt": -1.555,
+        "by_gsm_nt": 0.72,
+        "bz_gsm_nt": -1.035,
+        "bt_nt": 2.255
       },
       "plasma_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "mag_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json"
     },
     "xray": {
-      "timestamp_utc": "2026-11-29T05:48:00+00:00",
-      "flux_w_m2": 3.43061628882424e-07,
-      "class": "B3.4",
+      "timestamp_utc": "2026-11-29T05:58:00+00:00",
+      "flux_w_m2": 4.192104086087056e-07,
+      "class": "B4.2",
       "energy": "0.1-0.8nm",
       "satellite": 18
     },
     "protons": {
-      "timestamp_utc": "2026-11-29T05:40:00+00:00",
-      "flux": 0.19951331615447998,
+      "timestamp_utc": "2026-11-29T05:50:00+00:00",
+      "flux": 0.23537088930606842,
       "energy": ">=10 MeV",
       "units": null,
       "satellite": 18
     },
     "electrons": {
-      "timestamp_utc": "2026-11-29T05:45:00+00:00",
-      "flux": 236.07408142089844,
+      "timestamp_utc": "2026-11-29T05:50:00+00:00",
+      "flux": 172.01779174804688,
       "energy": ">=2 MeV",
       "units": null,
       "satellite": 19
@@ -102,7 +94,7 @@
     "scales": {
       "1": {
         "DateStamp": "2026-11-29",
-        "TimeStamp": "05:48:00",
+        "TimeStamp": "05:59:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -115,8 +107,8 @@
           "Prob": "1"
         },
         "G": {
-          "Scale": "1",
-          "Text": "minor"
+          "Scale": "0",
+          "Text": "none"
         }
       },
       "2": {
@@ -161,7 +153,7 @@
   },
   "drap": {
     "status": "parsed",
-    "timestamp_utc": "2026-11-29T05:47:00+00:00",
+    "timestamp_utc": "2026-11-29T05:58:00+00:00",
     "metric": "highest frequency affected by at least 1 dB of D-region absorption",
     "units": "MHz",
     "grid": {
@@ -255,7 +247,7 @@
   },
   "validation": {
     "scales": true,
-    "kp": true,
+    "kp": false,
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
@@ -276,5 +268,7 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": []
+  "missing_required_sections": [
+    "kp"
+  ]
 }
