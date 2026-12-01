@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-01T13:11:50.270474+00:00",
+  "generated_at": "2026-12-01T13:21:42.347106+00:00",
   "status": "error",
   "errors": [
-    "AEMET rayos: HTTP Error 429: Too Many Requests",
     "IN91PO: HTTP Error 503: Service Unavailable",
     "Galicia: HTTP Error 503: Service Unavailable",
     "Cantabrico: HTTP Error 503: Service Unavailable",
     "Centro: HTTP Error 503: Service Unavailable",
     "Mediterraneo: HTTP Error 503: Service Unavailable",
-    "Andalucia: <urlopen error [Errno 104] Connection reset by peer>",
+    "Andalucia: HTTP Error 503: Service Unavailable",
     "Baleares: HTTP Error 503: Service Unavailable",
     "Canarias: HTTP Error 503: Service Unavailable"
   ],
@@ -40,7 +39,7 @@
     },
     "Andalucia": {
       "status": "error",
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Baleares": {
       "status": "error",
@@ -52,7 +51,13 @@
     }
   },
   "aemet_lightning": {
-    "status": "error",
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "status": "map_received",
+    "event_count": null,
+    "regional_event_counts": null,
+    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
+    "content_type": "image/gif;charset=ISO-8859-15",
+    "bytes": 9193,
+    "regional_validation": "pending",
+    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
 }
