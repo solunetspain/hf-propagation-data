@@ -1,55 +1,58 @@
 {
-  "generated_at": "2026-12-01T13:01:43.297531+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-01T13:11:50.270474+00:00",
+  "status": "error",
   "errors": [
-    "IN91PO: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "Galicia: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "Cantabrico: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "Centro: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    "AEMET rayos: HTTP Error 429: Too Many Requests",
+    "IN91PO: HTTP Error 503: Service Unavailable",
+    "Galicia: HTTP Error 503: Service Unavailable",
+    "Cantabrico: HTTP Error 503: Service Unavailable",
+    "Centro: HTTP Error 503: Service Unavailable",
+    "Mediterraneo: HTTP Error 503: Service Unavailable",
+    "Andalucia: <urlopen error [Errno 104] Connection reset by peer>",
+    "Baleares: HTTP Error 503: Service Unavailable",
+    "Canarias: HTTP Error 503: Service Unavailable"
   ],
   "validation": {
-    "model_response_received": true,
+    "model_response_received": false,
     "current_and_forecast_separated": true,
     "direct_lightning_observations_obtained": false
   },
   "points": {
     "IN91PO": {
       "status": "error",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Galicia": {
       "status": "error",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Cantabrico": {
       "status": "error",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Centro": {
       "status": "error",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Mediterraneo": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Andalucia": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     "Baleares": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Canarias": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   },
   "aemet_lightning": {
-    "status": "map_received",
-    "event_count": null,
-    "regional_event_counts": null,
-    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
-    "content_type": "image/gif;charset=ISO-8859-15",
-    "bytes": 9193,
-    "regional_validation": "pending",
-    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
+    "status": "error",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
 }
