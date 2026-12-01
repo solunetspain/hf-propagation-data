@@ -1,7 +1,10 @@
 {
-  "generated_at": "2026-12-01T19:01:35.877415+00:00",
+  "generated_at": "2026-12-01T19:11:50.672472+00:00",
   "status": "ok",
-  "errors": [],
+  "errors": [
+    "AEMET rayos: HTTP Error 429: Too Many Requests",
+    "Canarias: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -30,17 +33,12 @@
       "status": "ok"
     },
     "Canarias": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     }
   },
   "aemet_lightning": {
-    "status": "map_received",
-    "event_count": null,
-    "regional_event_counts": null,
-    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
-    "content_type": "image/gif;charset=ISO-8859-15",
-    "bytes": 9175,
-    "regional_validation": "pending",
-    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
+    "status": "error",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
 }
