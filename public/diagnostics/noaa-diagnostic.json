@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T02:21:33.687840+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-01T02:31:40.825369+00:00",
+  "status": "ok",
   "requests": [
     {
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
@@ -36,14 +36,21 @@
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2920331,
+      "bytes": 2921021,
+      "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 1654611,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 162806,
+      "bytes": 162801,
       "usable": true
     },
     {
@@ -57,7 +64,7 @@
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 7310,
+      "bytes": 7203,
       "usable": true
     },
     {
@@ -82,15 +89,13 @@
       "usable": true
     }
   ],
-  "errors": [
-    "magnetic_field: Expecting value: line 1 column 1654590 (char 1654589)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
     "kp": true,
     "kp_estimated_1m": true,
     "solar_wind": true,
-    "magnetic_field": false,
+    "magnetic_field": true,
     "xray": true,
     "protons": true,
     "electrons": true,
@@ -98,7 +103,7 @@
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
@@ -109,7 +114,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "magnetic_field"
-  ]
+  "missing_required_sections": []
 }
