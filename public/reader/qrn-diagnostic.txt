@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T10:02:31.008606+00:00",
+  "generated_at": "2026-12-01T10:11:52.398255+00:00",
   "status": "ok",
   "errors": [
-    "AEMET rayos: HTTP Error 429: Too Many Requests",
     "IN91PO: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "Galicia: <urlopen error _ssl.c:994: The handshake operation timed out>",
-    "Cantabrico: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    "Cantabrico: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "Centro: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
   "validation": {
     "model_response_received": true,
@@ -26,7 +26,8 @@
       "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "Centro": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "Mediterraneo": {
       "status": "ok"
@@ -42,7 +43,13 @@
     }
   },
   "aemet_lightning": {
-    "status": "error",
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "status": "map_received",
+    "event_count": null,
+    "regional_event_counts": null,
+    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
+    "content_type": "image/gif;charset=ISO-8859-15",
+    "bytes": 9199,
+    "regional_validation": "pending",
+    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
 }
