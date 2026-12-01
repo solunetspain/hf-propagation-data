@@ -1,10 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:31:41.604386+00:00",
+  "generated_at": "2026-12-01T14:42:28.476583+00:00",
   "status": "ok",
-  "errors": [
-    "AEMET rayos: HTTP Error 429: Too Many Requests",
-    "Cantabrico: The read operation timed out"
-  ],
+  "errors": [],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -18,8 +15,7 @@
       "status": "ok"
     },
     "Cantabrico": {
-      "status": "error",
-      "error": "TimeoutError: The read operation timed out"
+      "status": "ok"
     },
     "Centro": {
       "status": "ok"
@@ -38,7 +34,13 @@
     }
   },
   "aemet_lightning": {
-    "status": "error",
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "status": "map_received",
+    "event_count": null,
+    "regional_event_counts": null,
+    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
+    "content_type": "image/gif;charset=ISO-8859-15",
+    "bytes": 9193,
+    "regional_validation": "pending",
+    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
 }
