@@ -1,6 +1,6 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-12-01T03:04:42.470244+00:00",
+  "generated_at": "2026-12-01T03:11:47.829095+00:00",
   "status": "ok",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
@@ -17,24 +17,38 @@
   "classification": "Observed reports after strict local post-filtering",
   "bands": {
     "40m": {
-      "report_count": 4,
-      "station_count": 5,
-      "route_count": 4,
+      "report_count": 3,
+      "station_count": 4,
+      "route_count": 3,
       "modes": {
-        "FT4": 4
+        "FT4": 3
       },
       "directions": {
-        "received_in_IN91": 4
+        "received_in_IN91": 3
       },
       "distance_km": {
         "minimum": 757.5,
-        "median": 5038.4,
-        "maximum": 7308.4
+        "median": 3432.0,
+        "maximum": 7148.9
       },
-      "latest_observation_utc": "2026-12-01T03:02:13+00:00"
+      "latest_observation_utc": "2026-12-01T03:02:36+00:00"
     }
   },
   "examples": [
+    {
+      "timestamp_utc": "2026-12-01T03:02:36+00:00",
+      "frequency_hz": 7049094.0,
+      "band": "40m",
+      "mode": "FT4",
+      "direction": "received_in_IN91",
+      "local_scope": "exact_IN91PO",
+      "sender_callsign": "KN4DS",
+      "sender_locator": "EM82DM64MN",
+      "receiver_callsign": "EA2EWL",
+      "receiver_locator": "IN91PO73",
+      "snr_db": "-21",
+      "distance_km": 7148.9
+    },
     {
       "timestamp_utc": "2026-12-01T03:02:13+00:00",
       "frequency_hz": 7048223.0,
@@ -62,61 +76,33 @@
       "receiver_locator": "IN91PO73",
       "snr_db": "2",
       "distance_km": 3432.0
-    },
-    {
-      "timestamp_utc": "2026-12-01T02:53:06+00:00",
-      "frequency_hz": 7048899.0,
-      "band": "40m",
-      "mode": "FT4",
-      "direction": "received_in_IN91",
-      "local_scope": "exact_IN91PO",
-      "sender_callsign": "AI4FR",
-      "sender_locator": "EL88TJ",
-      "receiver_callsign": "EA2EWL",
-      "receiver_locator": "IN91PO73",
-      "snr_db": "-14",
-      "distance_km": 7308.4
-    },
-    {
-      "timestamp_utc": "2026-12-01T02:51:13+00:00",
-      "frequency_hz": 7049001.0,
-      "band": "40m",
-      "mode": "FT4",
-      "direction": "received_in_IN91",
-      "local_scope": "exact_IN91PO",
-      "sender_callsign": "WP4SBC",
-      "sender_locator": "FK77BX",
-      "receiver_callsign": "EA2EWL",
-      "receiver_locator": "IN91PO73",
-      "snr_db": "-4",
-      "distance_km": 6644.8
     }
   ],
   "content_type": "text/xml; charset=utf-8",
   "http_attempts": 1,
-  "upstream_report_count": 4,
-  "accepted_report_count": 4,
+  "upstream_report_count": 3,
+  "accepted_report_count": 3,
   "scope_summary": {
-    "exact_in91po_report_count": 4,
-    "regional_in91_report_count": 4,
+    "exact_in91po_report_count": 3,
+    "regional_in91_report_count": 3,
     "preferred_scope": "exact_IN91PO",
     "exact_in91po_bands": {
       "40m": {
-        "report_count": 4,
-        "station_count": 5,
-        "route_count": 4,
+        "report_count": 3,
+        "station_count": 4,
+        "route_count": 3,
         "modes": {
-          "FT4": 4
+          "FT4": 3
         },
         "directions": {
-          "received_in_IN91": 4
+          "received_in_IN91": 3
         },
         "distance_km": {
           "minimum": 757.5,
-          "median": 5038.4,
-          "maximum": 7308.4
+          "median": 3432.0,
+          "maximum": 7148.9
         },
-        "latest_observation_utc": "2026-12-01T03:02:13+00:00"
+        "latest_observation_utc": "2026-12-01T03:02:36+00:00"
       }
     }
   },
