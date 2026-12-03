@@ -1,7 +1,10 @@
 {
-  "generated_at": "2026-12-03T15:41:48.553669+00:00",
+  "generated_at": "2026-12-03T15:51:39.172380+00:00",
   "status": "ok",
-  "errors": [],
+  "errors": [
+    "AEMET rayos: HTTP Error 429: Too Many Requests",
+    "Andalucia: <urlopen error [Errno 104] Connection reset by peer>"
+  ],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -24,7 +27,8 @@
       "status": "ok"
     },
     "Andalucia": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
     },
     "Baleares": {
       "status": "ok"
@@ -34,13 +38,7 @@
     }
   },
   "aemet_lightning": {
-    "status": "map_received",
-    "event_count": null,
-    "regional_event_counts": null,
-    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
-    "content_type": "image/gif;charset=ISO-8859-15",
-    "bytes": 9193,
-    "regional_validation": "pending",
-    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
+    "status": "error",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
 }
