@@ -1,10 +1,10 @@
 {
   "source": "NOAA/SWPC compact summary",
-  "generated_at": "2026-12-07T08:01:44.129457+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-07T08:11:42.931460+00:00",
+  "status": "ok",
   "current": {
     "scales": {
-      "timestamp_utc": "2026-12-07T07:59:00+00:00",
+      "timestamp_utc": "2026-12-07T08:10:00+00:00",
       "R": {
         "Scale": "0",
         "Text": "none",
@@ -30,47 +30,54 @@
       "classification": "official 3-hour planetary Kp; estimated planetary A"
     },
     "geomagnetic_estimated_1m": {
-      "timestamp_utc": "2026-12-07T07:56:00+00:00",
+      "timestamp_utc": "2026-12-07T08:07:00+00:00",
       "kp": 2.0,
-      "estimated_kp": 2.33,
-      "kp_code": "2P",
+      "estimated_kp": 2.0,
+      "kp_code": "2Z",
       "classification": "estimated 1-minute Kp; auxiliary, not official 3-hour Kp"
     },
     "solar_wind": {
       "plasma": {
-        "timestamp_utc": "2026-12-07T07:57:00+00:00",
+        "timestamp_utc": "2026-12-07T08:08:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "density_p_cm3": 1.635,
-        "speed_km_s": 556.35,
-        "temperature_k": 499709.5
+        "density_p_cm3": 1.815,
+        "speed_km_s": 572.4,
+        "temperature_k": 427783.0
       },
       "magnetic_field": {
-        "timestamp_utc": "2026-12-07T07:57:00+00:00",
+        "timestamp_utc": "2026-12-07T08:08:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "bx_gsm_nt": 1.945,
-        "by_gsm_nt": 0.395,
-        "bz_gsm_nt": 5.125,
-        "bt_nt": 6.005
+        "bx_gsm_nt": 0.235,
+        "by_gsm_nt": -3.415,
+        "bz_gsm_nt": 5.015,
+        "bt_nt": 6.285
       },
       "plasma_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "mag_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json"
     },
+    "xray": {
+      "timestamp_utc": "2026-12-07T08:08:00+00:00",
+      "flux_w_m2": 5.954782977823925e-07,
+      "class": "B6.0",
+      "energy": "0.1-0.8nm",
+      "satellite": 18
+    },
     "protons": {
-      "timestamp_utc": "2026-12-07T07:50:00+00:00",
-      "flux": 0.2107001096010208,
+      "timestamp_utc": "2026-12-07T08:00:00+00:00",
+      "flux": 0.2245759665966034,
       "energy": ">=10 MeV",
       "units": null,
       "satellite": 18
     },
     "electrons": {
-      "timestamp_utc": "2026-12-07T07:55:00+00:00",
-      "flux": 1027.6441650390625,
+      "timestamp_utc": "2026-12-07T08:05:00+00:00",
+      "flux": 1337.940673828125,
       "energy": ">=2 MeV",
       "units": null,
       "satellite": 19
@@ -95,7 +102,7 @@
     "scales": {
       "1": {
         "DateStamp": "2026-12-07",
-        "TimeStamp": "07:59:00",
+        "TimeStamp": "08:10:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -154,7 +161,7 @@
   },
   "drap": {
     "status": "parsed",
-    "timestamp_utc": "2026-12-07T07:58:00+00:00",
+    "timestamp_utc": "2026-12-07T08:08:00+00:00",
     "metric": "highest frequency affected by at least 1 dB of D-region absorption",
     "units": "MHz",
     "grid": {
@@ -174,7 +181,7 @@
         "longitude": -0.7083333,
         "grid_latitude": 41.0,
         "grid_longitude": -2.0,
-        "highest_frequency_affected_1db_mhz": 0.4
+        "highest_frequency_affected_1db_mhz": 0.5
       },
       "Galicia": {
         "latitude": 42.75,
@@ -188,14 +195,14 @@
         "longitude": -3.0,
         "grid_latitude": 43.0,
         "grid_longitude": -2.0,
-        "highest_frequency_affected_1db_mhz": 0.3
+        "highest_frequency_affected_1db_mhz": 0.4
       },
       "Centro": {
         "latitude": 40.42,
         "longitude": -3.7,
         "grid_latitude": 41.0,
         "grid_longitude": -2.0,
-        "highest_frequency_affected_1db_mhz": 0.4
+        "highest_frequency_affected_1db_mhz": 0.5
       },
       "Mediterraneo": {
         "latitude": 39.47,
@@ -223,11 +230,11 @@
         "longitude": -15.42,
         "grid_latitude": 29.0,
         "grid_longitude": -14.0,
-        "highest_frequency_affected_1db_mhz": 0.2
+        "highest_frequency_affected_1db_mhz": 0.3
       }
     },
     "spain": {
-      "median_mhz": 0.4,
+      "median_mhz": 0.45,
       "maximum_mhz": 0.7
     }
   },
@@ -252,7 +259,7 @@
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
-    "xray": false,
+    "xray": true,
     "protons": true,
     "electrons": true,
     "solar_flux": true,
@@ -269,7 +276,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "xray"
-  ]
+  "missing_required_sections": []
 }
