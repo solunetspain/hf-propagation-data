@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:52:18.099630+00:00",
+  "generated_at": "2026-12-08T17:02:15.835346+00:00",
   "status": "ok",
   "requests": [
     {
@@ -26,17 +26,24 @@
       "product": "daily planetary A"
     },
     {
+      "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 27925,
+      "usable": true
+    },
+    {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2786152,
+      "bytes": 2786125,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1593313,
+      "bytes": 1592408,
       "usable": true
     },
     {
@@ -50,14 +57,14 @@
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 59103,
+      "bytes": 59094,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 6932,
+      "bytes": 6726,
       "usable": true
     },
     {
@@ -82,13 +89,11 @@
       "usable": true
     }
   ],
-  "errors": [
-    "kp_estimated_1m: Extra data: line 1 column 27848 (char 27847)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
     "kp": true,
-    "kp_estimated_1m": false,
+    "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
     "xray": true,
@@ -98,7 +103,7 @@
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
