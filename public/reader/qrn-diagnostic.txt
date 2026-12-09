@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-09T07:21:50.323858+00:00",
+  "generated_at": "2026-12-09T07:31:36.659202+00:00",
   "status": "ok",
-  "errors": [],
+  "errors": [
+    "AEMET rayos: AEMET no devolvió la URL de datos de rayos"
+  ],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -34,13 +36,7 @@
     }
   },
   "aemet_lightning": {
-    "status": "map_received",
-    "event_count": null,
-    "regional_event_counts": null,
-    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
-    "content_type": "image/gif;charset=ISO-8859-15",
-    "bytes": 9191,
-    "regional_validation": "pending",
-    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
+    "status": "error",
+    "error": "ValueError: AEMET no devolvió la URL de datos de rayos"
   }
 }
