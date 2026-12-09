@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T06:01:37.649005+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-09T06:11:29.106483+00:00",
+  "status": "ok",
   "requests": [
     {
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
@@ -8,6 +8,22 @@
       "content_type": "application/json",
       "bytes": 1099,
       "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 4477,
+      "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/text/daily-geomagnetic-indices.txt",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 3877,
+      "usable": true,
+      "planetary_a_index": 5.0,
+      "product": "daily planetary A"
     },
     {
       "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
@@ -20,35 +36,35 @@
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2661444,
+      "bytes": 2658506,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1524997,
+      "bytes": 1523929,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 162982,
+      "bytes": 162993,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 59101,
+      "bytes": 59949,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 7322,
+      "bytes": 7324,
       "usable": true
     },
     {
@@ -73,12 +89,10 @@
       "usable": true
     }
   ],
-  "errors": [
-    "kp: Expecting value: line 1 column 4401 (char 4400)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
-    "kp": false,
+    "kp": true,
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
@@ -89,7 +103,7 @@
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
@@ -100,7 +114,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "kp"
-  ]
+  "missing_required_sections": []
 }
