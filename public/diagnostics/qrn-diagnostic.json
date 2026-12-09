@@ -1,9 +1,7 @@
 {
-  "generated_at": "2026-12-09T08:02:04.144118+00:00",
+  "generated_at": "2026-12-09T08:11:47.583981+00:00",
   "status": "ok",
-  "errors": [
-    "AEMET rayos: HTTP Error 404: Not Found"
-  ],
+  "errors": [],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -36,7 +34,13 @@
     }
   },
   "aemet_lightning": {
-    "status": "error",
-    "error": "HTTPError: HTTP Error 404: Not Found"
+    "status": "map_received",
+    "event_count": null,
+    "regional_event_counts": null,
+    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
+    "content_type": "image/gif;charset=ISO-8859-15",
+    "bytes": 9191,
+    "regional_validation": "pending",
+    "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
 }
