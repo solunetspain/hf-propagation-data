@@ -1,10 +1,10 @@
 {
   "source": "NOAA/SWPC compact summary",
-  "generated_at": "2026-12-14T09:12:20.133917+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-14T09:22:14.189138+00:00",
+  "status": "partial",
   "current": {
     "scales": {
-      "timestamp_utc": "2026-12-14T09:10:00+00:00",
+      "timestamp_utc": "2026-12-14T09:20:00+00:00",
       "R": {
         "Scale": "0",
         "Text": "none",
@@ -30,7 +30,7 @@
       "classification": "official 3-hour planetary Kp; estimated planetary A"
     },
     "geomagnetic_estimated_1m": {
-      "timestamp_utc": "2026-12-14T09:07:00+00:00",
+      "timestamp_utc": "2026-12-14T09:18:00+00:00",
       "kp": 0.0,
       "estimated_kp": 0.0,
       "kp_code": "0Z",
@@ -38,46 +38,39 @@
     },
     "solar_wind": {
       "plasma": {
-        "timestamp_utc": "2026-12-14T09:07:00+00:00",
+        "timestamp_utc": "2026-12-14T09:16:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "density_p_cm3": 5.135,
-        "speed_km_s": 418.8,
-        "temperature_k": 275190.0
+        "density_p_cm3": 4.015,
+        "speed_km_s": 407.15,
+        "temperature_k": 299205.0
       },
       "magnetic_field": {
-        "timestamp_utc": "2026-12-14T09:08:00+00:00",
+        "timestamp_utc": "2026-12-14T09:18:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "bx_gsm_nt": -3.195,
-        "by_gsm_nt": -4.55,
-        "bz_gsm_nt": -3.935,
-        "bt_nt": 6.835
+        "bx_gsm_nt": -6.165,
+        "by_gsm_nt": -1.74,
+        "bz_gsm_nt": -1.725,
+        "bt_nt": 7.09
       },
       "plasma_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "mag_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json"
     },
-    "xray": {
-      "timestamp_utc": "2026-12-14T09:08:00+00:00",
-      "flux_w_m2": 3.8840067873024964e-07,
-      "class": "B3.9",
-      "energy": "0.1-0.8nm",
-      "satellite": 18
-    },
     "protons": {
-      "timestamp_utc": "2026-12-14T09:00:00+00:00",
-      "flux": 0.22823908925056458,
+      "timestamp_utc": "2026-12-14T09:10:00+00:00",
+      "flux": 0.21455448865890503,
       "energy": ">=10 MeV",
       "units": null,
       "satellite": 18
     },
     "electrons": {
-      "timestamp_utc": "2026-12-14T09:00:00+00:00",
-      "flux": 230.07505798339844,
+      "timestamp_utc": "2026-12-14T09:15:00+00:00",
+      "flux": 220.25604248046875,
       "energy": ">=2 MeV",
       "units": null,
       "satellite": 19
@@ -102,7 +95,7 @@
     "scales": {
       "1": {
         "DateStamp": "2026-12-14",
-        "TimeStamp": "09:10:00",
+        "TimeStamp": "09:20:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -161,7 +154,7 @@
   },
   "drap": {
     "status": "parsed",
-    "timestamp_utc": "2026-12-14T09:09:00+00:00",
+    "timestamp_utc": "2026-12-14T09:19:00+00:00",
     "metric": "highest frequency affected by at least 1 dB of D-region absorption",
     "units": "MHz",
     "grid": {
@@ -209,7 +202,7 @@
         "longitude": -0.38,
         "grid_latitude": 39.0,
         "grid_longitude": -2.0,
-        "highest_frequency_affected_1db_mhz": 0.3
+        "highest_frequency_affected_1db_mhz": 0.4
       },
       "Andalucia": {
         "latitude": 37.39,
@@ -230,7 +223,7 @@
         "longitude": -15.42,
         "grid_latitude": 29.0,
         "grid_longitude": -14.0,
-        "highest_frequency_affected_1db_mhz": 0.3
+        "highest_frequency_affected_1db_mhz": 0.4
       }
     },
     "spain": {
@@ -259,7 +252,7 @@
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
-    "xray": true,
+    "xray": false,
     "protons": true,
     "electrons": true,
     "solar_flux": true,
@@ -276,5 +269,7 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": []
+  "missing_required_sections": [
+    "xray"
+  ]
 }
