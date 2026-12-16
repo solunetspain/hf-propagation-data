@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:02:21.156245+00:00",
+  "generated_at": "2026-12-16T12:12:23.109596+00:00",
   "status": "ok",
   "requests": [
     {
@@ -26,38 +26,45 @@
       "product": "daily planetary A"
     },
     {
+      "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 27847,
+      "usable": true
+    },
+    {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2852061,
+      "bytes": 2851302,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1719426,
+      "bytes": 1719375,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 163497,
+      "bytes": 163047,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 59142,
+      "bytes": 59140,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 7346,
+      "bytes": 7342,
       "usable": true
     },
     {
@@ -82,13 +89,11 @@
       "usable": true
     }
   ],
-  "errors": [
-    "kp_estimated_1m: Extra data: line 1 column 27848 (char 27847)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
     "kp": true,
-    "kp_estimated_1m": false,
+    "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
     "xray": true,
@@ -98,7 +103,7 @@
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
