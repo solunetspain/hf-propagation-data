@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:22:16.580385+00:00",
+  "generated_at": "2026-12-17T05:32:13.981904+00:00",
   "status": "ok",
   "requests": [
     {
@@ -29,28 +29,42 @@
       "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 27925,
+      "bytes": 28003,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2840634,
+      "bytes": 2836945,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1662815,
+      "bytes": 1658497,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 163275,
+      "bytes": 163283,
+      "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 59953,
+      "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 7244,
       "usable": true
     },
     {
@@ -75,10 +89,7 @@
       "usable": true
     }
   ],
-  "errors": [
-    "protons: Expecting value: line 1 column 59105 (char 59104)",
-    "electrons: Expecting value: line 1 column 7244 (char 7243)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
     "kp": true,
@@ -86,13 +97,13 @@
     "solar_wind": true,
     "magnetic_field": true,
     "xray": true,
-    "protons": false,
-    "electrons": false,
+    "protons": true,
+    "electrons": true,
     "solar_flux": true,
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 9,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
