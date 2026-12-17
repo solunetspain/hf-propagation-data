@@ -1,6 +1,6 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-12-17T17:31:54.390652+00:00",
+  "generated_at": "2026-12-17T17:41:36.570149+00:00",
   "status": "ok",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
@@ -17,60 +17,84 @@
   "classification": "Observed reports after strict local post-filtering",
   "bands": {
     "40m": {
-      "report_count": 538,
-      "station_count": 500,
-      "route_count": 538,
+      "report_count": 64,
+      "station_count": 64,
+      "route_count": 64,
       "modes": {
-        "FT8": 538
+        "FT8": 64
       },
       "directions": {
-        "received_in_IN91": 154,
-        "transmitted_from_IN91": 384
+        "received_in_IN91": 51,
+        "transmitted_from_IN91": 13
       },
       "distance_km": {
-        "minimum": 195.8,
-        "median": 1352.2,
-        "maximum": 19721.1
+        "minimum": 962.5,
+        "median": 1468.2,
+        "maximum": 19509.8
       },
-      "latest_observation_utc": "2026-12-17T17:28:45+00:00"
+      "latest_observation_utc": "2026-12-17T17:29:00+00:00"
     },
     "20m": {
-      "report_count": 106,
-      "station_count": 105,
-      "route_count": 106,
+      "report_count": 1,
+      "station_count": 2,
+      "route_count": 1,
       "modes": {
-        "FT8": 106
+        "FT8": 1
       },
       "directions": {
-        "received_in_IN91": 23,
-        "transmitted_from_IN91": 83
+        "received_in_IN91": 1
       },
       "distance_km": {
-        "minimum": 206.5,
-        "median": 5869.4,
-        "maximum": 9013.7
+        "minimum": 1816.5,
+        "median": 1816.5,
+        "maximum": 1816.5
       },
-      "latest_observation_utc": "2026-12-17T17:24:15+00:00"
-    },
-    "15m": {
-      "report_count": 6,
-      "station_count": 7,
-      "route_count": 6,
-      "modes": {
-        "FT8": 6
-      },
-      "directions": {
-        "received_in_IN91": 6
-      },
-      "distance_km": {
-        "minimum": 5588.7,
-        "median": 7102.5,
-        "maximum": 9407.7
-      },
-      "latest_observation_utc": "2026-12-17T17:21:59+00:00"
+      "latest_observation_utc": "2026-12-17T17:36:59+00:00"
     }
   },
   "examples": [
+    {
+      "timestamp_utc": "2026-12-17T17:36:59+00:00",
+      "frequency_hz": 14076070.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "SP6FME",
+      "sender_locator": "JO90CI",
+      "receiver_callsign": "EA1HDN",
+      "receiver_locator": "IN91AS",
+      "snr_db": "-18",
+      "distance_km": 1816.5
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:29:00+00:00",
+      "frequency_hz": 7075281.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2AVX",
+      "sender_locator": "IN91JR",
+      "receiver_callsign": "DC4HP",
+      "receiver_locator": "JO43KB",
+      "snr_db": "-11",
+      "distance_km": 1467.9
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:28:45+00:00",
+      "frequency_hz": 7075109.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2AVX",
+      "sender_locator": "IN91JR",
+      "receiver_callsign": "F8PKC",
+      "receiver_locator": "JN38MG",
+      "snr_db": "-8",
+      "distance_km": 973.5
+    },
     {
       "timestamp_utc": "2026-12-17T17:28:45+00:00",
       "frequency_hz": 7075106.0,
@@ -86,18 +110,18 @@
       "distance_km": 2438.8
     },
     {
-      "timestamp_utc": "2026-12-17T17:28:30+00:00",
-      "frequency_hz": 7075116.0,
+      "timestamp_utc": "2026-12-17T17:28:45+00:00",
+      "frequency_hz": 7075112.0,
       "band": "40m",
       "mode": "FT8",
       "direction": "transmitted_from_IN91",
       "local_scope": "regional_IN91",
       "sender_callsign": "EA2AVX",
       "sender_locator": "IN91JR",
-      "receiver_callsign": "PD4RL",
-      "receiver_locator": "JO22NR",
-      "snr_db": "-8",
-      "distance_km": 1312.1
+      "receiver_callsign": "DL1BJW",
+      "receiver_locator": "JO43CD",
+      "snr_db": "3",
+      "distance_km": 1450.9
     },
     {
       "timestamp_utc": "2026-12-17T17:28:30+00:00",
@@ -114,46 +138,18 @@
       "distance_km": 1184.7
     },
     {
-      "timestamp_utc": "2026-12-17T17:28:15+00:00",
-      "frequency_hz": 7075109.0,
+      "timestamp_utc": "2026-12-17T17:28:30+00:00",
+      "frequency_hz": 7075116.0,
       "band": "40m",
       "mode": "FT8",
       "direction": "transmitted_from_IN91",
       "local_scope": "regional_IN91",
       "sender_callsign": "EA2AVX",
       "sender_locator": "IN91JR",
-      "receiver_callsign": "OZ1P",
-      "receiver_locator": "JO65HP",
-      "snr_db": "-7",
-      "distance_km": 1843.4
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:28:15+00:00",
-      "frequency_hz": 7075109.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2AVX",
-      "sender_locator": "IN91JR",
-      "receiver_callsign": "G3ZSS",
-      "receiver_locator": "IO90NU",
-      "snr_db": "-6",
-      "distance_km": 1015.0
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:28:15+00:00",
-      "frequency_hz": 7075110.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2AVX",
-      "sender_locator": "IN91JR",
-      "receiver_callsign": "LZ4UX",
-      "receiver_locator": "KN23TB48",
-      "snr_db": "-17",
-      "distance_km": 2199.1
+      "receiver_callsign": "PD4RL",
+      "receiver_locator": "JO22NR",
+      "snr_db": "-8",
+      "distance_km": 1312.1
     },
     {
       "timestamp_utc": "2026-12-17T17:28:15+00:00",
@@ -206,24 +202,52 @@
       "local_scope": "regional_IN91",
       "sender_callsign": "EA2AVX",
       "sender_locator": "IN91JR",
+      "receiver_callsign": "OZ1P",
+      "receiver_locator": "JO65HP",
+      "snr_db": "-7",
+      "distance_km": 1843.4
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:28:15+00:00",
+      "frequency_hz": 7075109.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2AVX",
+      "sender_locator": "IN91JR",
+      "receiver_callsign": "G3ZSS",
+      "receiver_locator": "IO90NU",
+      "snr_db": "-6",
+      "distance_km": 1015.0
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:28:15+00:00",
+      "frequency_hz": 7075110.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2AVX",
+      "sender_locator": "IN91JR",
+      "receiver_callsign": "LZ4UX",
+      "receiver_locator": "KN23TB48",
+      "snr_db": "-17",
+      "distance_km": 2199.1
+    },
+    {
+      "timestamp_utc": "2026-12-17T17:28:15+00:00",
+      "frequency_hz": 7075109.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2AVX",
+      "sender_locator": "IN91JR",
       "receiver_callsign": "OE3KAS",
       "receiver_locator": "JN88DA",
       "snr_db": "-9",
       "distance_km": 1541.4
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:28:14+00:00",
-      "frequency_hz": 7075050.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "received_in_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "R4ADJ",
-      "sender_locator": "LN28GS",
-      "receiver_callsign": "EA2AVX",
-      "receiver_locator": "IN91JR",
-      "snr_db": "-14",
-      "distance_km": 3608.9
     },
     {
       "timestamp_utc": "2026-12-17T17:28:14+00:00",
@@ -254,18 +278,18 @@
       "distance_km": 1450.9
     },
     {
-      "timestamp_utc": "2026-12-17T17:27:44+00:00",
-      "frequency_hz": 7074823.0,
+      "timestamp_utc": "2026-12-17T17:28:14+00:00",
+      "frequency_hz": 7075050.0,
       "band": "40m",
       "mode": "FT8",
       "direction": "received_in_IN91",
       "local_scope": "regional_IN91",
-      "sender_callsign": "R6FX",
-      "sender_locator": "LN14LC",
+      "sender_callsign": "R4ADJ",
+      "sender_locator": "LN28GS",
       "receiver_callsign": "EA2AVX",
       "receiver_locator": "IN91JR",
-      "snr_db": "-16",
-      "distance_km": 3563.0
+      "snr_db": "-14",
+      "distance_km": 3608.9
     },
     {
       "timestamp_utc": "2026-12-17T17:27:44+00:00",
@@ -282,6 +306,20 @@
       "distance_km": 1468.5
     },
     {
+      "timestamp_utc": "2026-12-17T17:27:44+00:00",
+      "frequency_hz": 7074823.0,
+      "band": "40m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "R6FX",
+      "sender_locator": "LN14LC",
+      "receiver_callsign": "EA2AVX",
+      "receiver_locator": "IN91JR",
+      "snr_db": "-16",
+      "distance_km": 3563.0
+    },
+    {
       "timestamp_utc": "2026-12-17T17:27:30+00:00",
       "frequency_hz": 7075045.0,
       "band": "40m",
@@ -294,71 +332,15 @@
       "receiver_locator": "IN91JR",
       "snr_db": "-12",
       "distance_km": 1208.0
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:27:30+00:00",
-      "frequency_hz": 7075265.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "received_in_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "G6MMB",
-      "sender_locator": "IO91WM57",
-      "receiver_callsign": "EA2AVX",
-      "receiver_locator": "IN91JR",
-      "snr_db": "-13",
-      "distance_km": 1091.9
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:27:29+00:00",
-      "frequency_hz": 7075566.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "received_in_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "DH3UN",
-      "sender_locator": "JO31TL58",
-      "receiver_callsign": "EA2AVX",
-      "receiver_locator": "IN91JR",
-      "snr_db": "-11",
-      "distance_km": 1275.0
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:27:29+00:00",
-      "frequency_hz": 7075994.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "received_in_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "SQ3F",
-      "sender_locator": "JO81XK",
-      "receiver_callsign": "EA2AVX",
-      "receiver_locator": "IN91JR",
-      "snr_db": "-4",
-      "distance_km": 1810.5
-    },
-    {
-      "timestamp_utc": "2026-12-17T17:27:29+00:00",
-      "frequency_hz": 7075407.0,
-      "band": "40m",
-      "mode": "FT8",
-      "direction": "received_in_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "G3SWR",
-      "sender_locator": "IO94GV",
-      "receiver_callsign": "EA2AVX",
-      "receiver_locator": "IN91JR",
-      "snr_db": "-9",
-      "distance_km": 1464.2
     }
   ],
   "content_type": "text/xml; charset=utf-8",
   "http_attempts": 1,
-  "upstream_report_count": 650,
-  "accepted_report_count": 650,
+  "upstream_report_count": 65,
+  "accepted_report_count": 65,
   "scope_summary": {
     "exact_in91po_report_count": 0,
-    "regional_in91_report_count": 650,
+    "regional_in91_report_count": 65,
     "preferred_scope": "regional_IN91",
     "exact_in91po_bands": {}
   },
