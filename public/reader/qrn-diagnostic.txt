@@ -1,7 +1,9 @@
 {
-  "generated_at": "2026-12-17T12:01:38.438388+00:00",
+  "generated_at": "2026-12-17T12:11:50.505594+00:00",
   "status": "ok",
-  "errors": [],
+  "errors": [
+    "Andalucia: <urlopen error _ssl.c:994: The handshake operation timed out>"
+  ],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
@@ -24,7 +26,8 @@
       "status": "ok"
     },
     "Andalucia": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "Baleares": {
       "status": "ok"
@@ -39,7 +42,7 @@
     "regional_event_counts": null,
     "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa",
     "content_type": "image/gif;charset=ISO-8859-15",
-    "bytes": 9489,
+    "bytes": 9600,
     "regional_validation": "pending",
     "interpretation": "Mapa gráfico recibido; requiere georreferenciación para validar por región."
   }
