@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:22:28.939864+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-18T10:32:13.341423+00:00",
+  "status": "ok",
   "requests": [
     {
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
@@ -29,35 +29,35 @@
       "url": "https://services.swpc.noaa.gov/json/planetary_k_index_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 28003,
+      "bytes": 27925,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2097000,
+      "bytes": 2088888,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1214682,
+      "bytes": 1210630,
       "usable": true
     },
     {
-      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 59141,
+      "bytes": 163862,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 7345,
+      "bytes": 7240,
       "usable": true
     },
     {
@@ -83,7 +83,7 @@
     }
   ],
   "errors": [
-    "xray: Extra data: line 1 column 163396 (char 163395)"
+    "protons: Expecting value: line 1 column 59144 (char 59143)"
   ],
   "validation": {
     "scales": true,
@@ -91,8 +91,8 @@
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
-    "xray": false,
-    "protons": true,
+    "xray": true,
+    "protons": false,
     "electrons": true,
     "solar_flux": true,
     "sunspots": true,
@@ -109,7 +109,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "xray"
-  ]
+  "missing_required_sections": []
 }
