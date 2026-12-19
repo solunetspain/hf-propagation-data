@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T18:21:41.443700+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-19T18:31:39.797627+00:00",
+  "status": "ok",
   "requests": [
     {
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
@@ -22,7 +22,7 @@
       "content_type": "text/plain",
       "bytes": 3877,
       "usable": true,
-      "planetary_a_index": 4.0,
+      "planetary_a_index": 2.67,
       "product": "daily planetary A"
     },
     {
@@ -36,7 +36,14 @@
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2939699,
+      "bytes": 2941211,
+      "usable": true
+    },
+    {
+      "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 1700682,
       "usable": true
     },
     {
@@ -50,14 +57,14 @@
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 59078,
+      "bytes": 59081,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 7208,
+      "bytes": 7311,
       "usable": true
     },
     {
@@ -82,15 +89,13 @@
       "usable": true
     }
   ],
-  "errors": [
-    "magnetic_field: Unterminated string starting at: line 1 column 1700474 (char 1700473)"
-  ],
+  "errors": [],
   "validation": {
     "scales": true,
     "kp": true,
     "kp_estimated_1m": true,
     "solar_wind": true,
-    "magnetic_field": false,
+    "magnetic_field": true,
     "xray": true,
     "protons": true,
     "electrons": true,
@@ -98,7 +103,7 @@
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 11,
   "required_sections": [
     "drap",
     "kp",
@@ -109,7 +114,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "magnetic_field"
-  ]
+  "missing_required_sections": []
 }
