@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo model-based QRN risk plus optional AEMET lightning observations",
-  "generated_at": "2026-12-19T10:31:42.518850+00:00",
+  "generated_at": "2026-12-19T10:42:01.283205+00:00",
   "status": "ok",
   "classification": "Modelled thunderstorm/QRN risk, not direct lightning detection. Current conditions and six-hour forecast are reported separately.",
   "direct_lightning_detection_validated": false,
@@ -34,7 +34,7 @@
         "risk": "bajo",
         "score": 1,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 220.0,
+        "max_cape_j_kg": 150.0,
         "max_precipitation_probability": 73,
         "reasons": [
           "probabilidad de precipitación prevista 73%"
@@ -65,16 +65,16 @@
           "time": "2026-12-19T10:30",
           "interval": 900,
           "weather_code": 80,
-          "precipitation": 0.28,
+          "precipitation": 0.33,
           "rain": 0.0,
-          "showers": 0.28
+          "showers": 0.33
         }
       },
       "forecast_6h": {
         "risk": "alto",
         "score": 4,
         "thunderstorm_code_present": true,
-        "max_cape_j_kg": 160.0,
+        "max_cape_j_kg": 130.0,
         "max_precipitation_probability": 100,
         "reasons": [
           "tormenta prevista por weather_code 95/96/99",
@@ -115,10 +115,10 @@
         "risk": "medio",
         "score": 2,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 430.0,
+        "max_cape_j_kg": 480.0,
         "max_precipitation_probability": 100,
         "reasons": [
-          "CAPE moderado previsto 430 J/kg",
+          "CAPE moderado previsto 480 J/kg",
           "probabilidad de precipitación prevista 100%"
         ],
         "times": [
@@ -156,7 +156,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 30.0,
+        "max_cape_j_kg": 50.0,
         "max_precipitation_probability": 18,
         "reasons": [],
         "times": [
@@ -232,7 +232,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 90.0,
+        "max_cape_j_kg": 70.0,
         "max_precipitation_probability": 23,
         "reasons": [],
         "times": [
@@ -260,7 +260,7 @@
         "observation": {
           "time": "2026-12-19T10:30",
           "interval": 900,
-          "weather_code": 3,
+          "weather_code": 2,
           "precipitation": 0.0,
           "rain": 0.0,
           "showers": 0.0
@@ -270,7 +270,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 130.0,
+        "max_cape_j_kg": 120.0,
         "max_precipitation_probability": 0,
         "reasons": [],
         "times": [
@@ -298,7 +298,7 @@
         "observation": {
           "time": "2026-12-19T10:30",
           "interval": 900,
-          "weather_code": 2,
+          "weather_code": 1,
           "precipitation": 0.0,
           "rain": 0.0,
           "showers": 0.0
@@ -324,6 +324,6 @@
   },
   "aemet_lightning": {
     "status": "error",
-    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte"
+    "error": "HTTPError: HTTP Error 500: Internal Server Error"
   }
 }
