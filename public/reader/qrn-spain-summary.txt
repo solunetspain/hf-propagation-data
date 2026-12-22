@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo model-based QRN risk plus optional AEMET lightning observations",
-  "generated_at": "2026-12-22T09:31:37.362979+00:00",
+  "generated_at": "2026-12-22T09:41:51.546615+00:00",
   "status": "ok",
   "classification": "Modelled thunderstorm/QRN risk, not direct lightning detection. Current conditions and six-hour forecast are reported separately.",
   "direct_lightning_detection_validated": false,
@@ -34,7 +34,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 10.0,
+        "max_cape_j_kg": 0.0,
         "max_precipitation_probability": 3,
         "reasons": [],
         "times": [
@@ -107,12 +107,13 @@
         }
       },
       "forecast_6h": {
-        "risk": "bajo",
-        "score": 1,
+        "risk": "medio",
+        "score": 2,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 270.0,
+        "max_cape_j_kg": 310.0,
         "max_precipitation_probability": 100,
         "reasons": [
+          "CAPE moderado previsto 310 J/kg",
           "probabilidad de precipitación prevista 100%"
         ],
         "times": [
@@ -188,7 +189,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 10.0,
+        "max_cape_j_kg": 40.0,
         "max_precipitation_probability": 5,
         "reasons": [],
         "times": [
@@ -254,17 +255,17 @@
         "observation": {
           "time": "2026-12-22T09:30",
           "interval": 900,
-          "weather_code": 3,
-          "precipitation": 0.0,
+          "weather_code": 80,
+          "precipitation": 0.08,
           "rain": 0.0,
-          "showers": 0.0
+          "showers": 0.08
         }
       },
       "forecast_6h": {
         "risk": "bajo",
         "score": 1,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 40.0,
+        "max_cape_j_kg": 60.0,
         "max_precipitation_probability": 85,
         "reasons": [
           "probabilidad de precipitación prevista 85%"
@@ -294,7 +295,7 @@
         "observation": {
           "time": "2026-12-22T09:30",
           "interval": 900,
-          "weather_code": 2,
+          "weather_code": 3,
           "precipitation": 0.0,
           "rain": 0.0,
           "showers": 0.0
@@ -304,7 +305,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 20.0,
+        "max_cape_j_kg": 10.0,
         "max_precipitation_probability": 3,
         "reasons": [],
         "times": [
