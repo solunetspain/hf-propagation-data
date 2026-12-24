@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-24T04:51:40.747832+00:00",
+  "generated_at": "2026-12-24T05:01:48.547347+00:00",
   "status": "ok",
   "errors": [
-    "AEMET rayos: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte"
+    "AEMET rayos: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte",
+    "Andalucia: <urlopen error _ssl.c:994: The handshake operation timed out>"
   ],
   "validation": {
     "model_response_received": true,
@@ -26,7 +27,8 @@
       "status": "ok"
     },
     "Andalucia": {
-      "status": "ok"
+      "status": "error",
+      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "Baleares": {
       "status": "ok"
