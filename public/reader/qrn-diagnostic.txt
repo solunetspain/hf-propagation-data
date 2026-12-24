@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-24T10:11:40.802332+00:00",
+  "generated_at": "2026-12-24T10:21:38.612744+00:00",
   "status": "ok",
-  "errors": [],
+  "errors": [
+    "AEMET rayos: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte"
+  ],
   "validation": {
     "model_response_received": true,
     "current_and_forecast_separated": true,
-    "direct_lightning_observations_obtained": true
+    "direct_lightning_observations_obtained": false
   },
   "points": {
     "IN91PO": {
@@ -34,13 +36,7 @@
     }
   },
   "aemet_lightning": {
-    "status": "parsed",
-    "event_count": 0,
-    "regional_event_counts": {
-      "Península": 0,
-      "Baleares": 0,
-      "Canarias": 0
-    },
-    "source": "https://opendata.aemet.es/opendata/api/red/rayos/mapa"
+    "status": "error",
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte"
   }
 }
