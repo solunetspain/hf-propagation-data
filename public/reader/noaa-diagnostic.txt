@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T17:56:13.860902+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-24T18:01:42.126277+00:00",
+  "status": "partial",
   "requests": [
     {
       "url": "https://services.swpc.noaa.gov/products/noaa-scales.json",
@@ -36,28 +36,21 @@
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 2260493,
+      "bytes": 2256068,
       "usable": true
     },
     {
       "url": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 1722513,
+      "bytes": 1722473,
       "usable": true
     },
     {
-      "url": "https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json",
+      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-electrons-6-hour.json",
       "http_status": 200,
       "content_type": "application/json",
-      "bytes": 163279,
-      "usable": true
-    },
-    {
-      "url": "https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json",
-      "http_status": 200,
-      "content_type": "application/json",
-      "bytes": 59892,
+      "bytes": 7320,
       "usable": true
     },
     {
@@ -83,7 +76,8 @@
     }
   ],
   "errors": [
-    "electrons: Extra data: line 1 column 7218 (char 7217)"
+    "xray: Extra data: line 1 column 163266 (char 163265)",
+    "protons: Extra data: line 1 column 59050 (char 59049)"
   ],
   "validation": {
     "scales": true,
@@ -91,14 +85,14 @@
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
-    "xray": true,
-    "protons": true,
-    "electrons": false,
+    "xray": false,
+    "protons": false,
+    "electrons": true,
     "solar_flux": true,
     "sunspots": true,
     "drap": true
   },
-  "valid_sections": 10,
+  "valid_sections": 9,
   "required_sections": [
     "drap",
     "kp",
@@ -109,5 +103,7 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": []
+  "missing_required_sections": [
+    "xray"
+  ]
 }
