@@ -1,6 +1,6 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-12-25T13:51:52.569584+00:00",
+  "generated_at": "2026-12-25T14:01:40.410115+00:00",
   "status": "ok",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
@@ -18,7 +18,7 @@
   "bands": {
     "20m": {
       "report_count": 2,
-      "station_count": 4,
+      "station_count": 3,
       "route_count": 2,
       "modes": {
         "CW": 2
@@ -27,14 +27,28 @@
         "transmitted_from_IN91": 2
       },
       "distance_km": {
-        "minimum": 1112.7,
-        "median": 1265.0,
-        "maximum": 1417.3
+        "minimum": 1417.3,
+        "median": 1593.7,
+        "maximum": 1770.1
       },
-      "latest_observation_utc": "2026-12-25T13:47:10+00:00"
+      "latest_observation_utc": "2026-12-25T13:51:45+00:00"
     }
   },
   "examples": [
+    {
+      "timestamp_utc": "2026-12-25T13:51:45+00:00",
+      "frequency_hz": 14031000.0,
+      "band": "20m",
+      "mode": "CW",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2C",
+      "sender_locator": "IN91GI08QP",
+      "receiver_callsign": "HF6UWU",
+      "receiver_locator": "JO81HI",
+      "snr_db": "12",
+      "distance_km": 1770.1
+    },
     {
       "timestamp_utc": "2026-12-25T13:47:10+00:00",
       "frequency_hz": 14031100.0,
@@ -48,20 +62,6 @@
       "receiver_locator": "JN68RN16",
       "snr_db": "14",
       "distance_km": 1417.3
-    },
-    {
-      "timestamp_utc": "2026-12-25T13:45:47+00:00",
-      "frequency_hz": 14031000.0,
-      "band": "20m",
-      "mode": "CW",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2K",
-      "sender_locator": "IN91MN",
-      "receiver_callsign": "IZ0FKE",
-      "receiver_locator": "JN61FW",
-      "snr_db": "7",
-      "distance_km": 1112.7
     }
   ],
   "content_type": "text/xml; charset=utf-8",
