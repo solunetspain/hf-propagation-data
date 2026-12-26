@@ -1,7 +1,7 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-12-26T22:11:54.483947+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-26T22:21:49.240701+00:00",
+  "status": "ok",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
     "callsign": "IN91",
@@ -15,21 +15,181 @@
   "query_strategy": "Official PSKReporter grid query: callsign=IN91 and modify=grid",
   "scope": "Reports with sender or receiver locator beginning IN91, amateur HF, last hour",
   "classification": "Observed reports after strict local post-filtering",
-  "bands": {},
-  "examples": [],
+  "bands": {
+    "20m": {
+      "report_count": 10,
+      "station_count": 11,
+      "route_count": 10,
+      "modes": {
+        "FT8": 10
+      },
+      "directions": {
+        "received_in_IN91": 9,
+        "transmitted_from_IN91": 1
+      },
+      "distance_km": {
+        "minimum": 733.9,
+        "median": 9144.0,
+        "maximum": 11610.3
+      },
+      "latest_observation_utc": "2026-12-26T22:18:15+00:00"
+    }
+  },
+  "examples": [
+    {
+      "timestamp_utc": "2026-12-26T22:18:15+00:00",
+      "frequency_hz": 14076288.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "transmitted_from_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "EA2Z",
+      "sender_locator": "IN91MP",
+      "receiver_callsign": "WESSEX",
+      "receiver_locator": "IO80QR",
+      "snr_db": "-14",
+      "distance_km": 1018.1
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:17:45+00:00",
+      "frequency_hz": 14074700.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "CX1AR",
+      "sender_locator": "GF15VE",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-18",
+      "distance_km": 10196.6
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:17:00+00:00",
+      "frequency_hz": 14075547.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "PY4STO",
+      "sender_locator": "GH80RM",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-17",
+      "distance_km": 8030.5
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:15:30+00:00",
+      "frequency_hz": 14076429.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "D2UY",
+      "sender_locator": "JI64DL",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-14",
+      "distance_km": 5414.6
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:15:00+00:00",
+      "frequency_hz": 14074652.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "PY3TD",
+      "sender_locator": "GG31TR",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-16",
+      "distance_km": 9396.9
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:14:15+00:00",
+      "frequency_hz": 14075126.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "CT1BFP",
+      "sender_locator": "IM59KJ",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-19",
+      "distance_km": 733.9
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:13:00+00:00",
+      "frequency_hz": 14076587.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "UR7FM/MM",
+      "sender_locator": "HF05",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-16",
+      "distance_km": 9314.1
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:13:00+00:00",
+      "frequency_hz": 14074860.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "LW7ECN",
+      "sender_locator": "GF12FA",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-18",
+      "distance_km": 10546.8
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:13:00+00:00",
+      "frequency_hz": 14075363.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "LU1VDF",
+      "sender_locator": "FE48GV",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-16",
+      "distance_km": 11610.3
+    },
+    {
+      "timestamp_utc": "2026-12-26T22:13:00+00:00",
+      "frequency_hz": 14076143.0,
+      "band": "20m",
+      "mode": "FT8",
+      "direction": "received_in_IN91",
+      "local_scope": "regional_IN91",
+      "sender_callsign": "PY5BH",
+      "sender_locator": "GG54JJ",
+      "receiver_callsign": "EA2Z",
+      "receiver_locator": "IN91MP",
+      "snr_db": "-12",
+      "distance_km": 8973.8
+    }
+  ],
   "content_type": "text/xml; charset=utf-8",
   "http_attempts": 1,
-  "upstream_report_count": 0,
-  "accepted_report_count": 0,
+  "upstream_report_count": 10,
+  "accepted_report_count": 10,
   "scope_summary": {
     "exact_in91po_report_count": 0,
-    "regional_in91_report_count": 0,
+    "regional_in91_report_count": 10,
     "preferred_scope": "regional_IN91",
     "exact_in91po_bands": {}
   },
   "rejected_report_counts": {},
-  "upstream_grid_filter_honored": false,
+  "upstream_grid_filter_honored": true,
   "upstream_filter_note": "Grid query may match either sender or receiver in IN91; strict local post-filter remains mandatory.",
-  "weight_recommendation": 0,
-  "limitation": "No local IN91 amateur-HF reports found after strict filtering."
+  "weight_recommendation": 1,
+  "limitation": null
 }
