@@ -1,7 +1,7 @@
 {
   "source": "PSKReporter",
-  "generated_at": "2026-12-26T22:41:57.104383+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-26T22:51:44.923620+00:00",
+  "status": "partial",
   "query_url": "https://retrieve.pskreporter.info/query?callsign=IN91&modify=grid&flowStartSeconds=-3600&frange=1800000-30000000&rptlimit=5000&rronly=1&noactive=1",
   "query_parameters": {
     "callsign": "IN91",
@@ -15,82 +15,21 @@
   "query_strategy": "Official PSKReporter grid query: callsign=IN91 and modify=grid",
   "scope": "Reports with sender or receiver locator beginning IN91, amateur HF, last hour",
   "classification": "Observed reports after strict local post-filtering",
-  "bands": {
-    "20m": {
-      "report_count": 3,
-      "station_count": 4,
-      "route_count": 3,
-      "modes": {
-        "FT8": 3
-      },
-      "directions": {
-        "transmitted_from_IN91": 3
-      },
-      "distance_km": {
-        "minimum": 453.2,
-        "median": 560.7,
-        "maximum": 1558.0
-      },
-      "latest_observation_utc": "2026-12-26T22:35:45+00:00"
-    }
-  },
-  "examples": [
-    {
-      "timestamp_utc": "2026-12-26T22:35:45+00:00",
-      "frequency_hz": 14076290.0,
-      "band": "20m",
-      "mode": "FT8",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2Z",
-      "sender_locator": "IN91MP",
-      "receiver_callsign": "EA7L",
-      "receiver_locator": "IM86QS",
-      "snr_db": "-16",
-      "distance_km": 560.7
-    },
-    {
-      "timestamp_utc": "2026-12-26T22:27:29+00:00",
-      "frequency_hz": 14076300.0,
-      "band": "20m",
-      "mode": "FT8",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2Z",
-      "sender_locator": "IN91MP",
-      "receiver_callsign": "DF9OX",
-      "receiver_locator": "JO53HH17",
-      "snr_db": "-18",
-      "distance_km": 1558.0
-    },
-    {
-      "timestamp_utc": "2026-12-26T22:26:59+00:00",
-      "frequency_hz": 14076285.0,
-      "band": "20m",
-      "mode": "FT8",
-      "direction": "transmitted_from_IN91",
-      "local_scope": "regional_IN91",
-      "sender_callsign": "EA2Z",
-      "sender_locator": "IN91MP",
-      "receiver_callsign": "EA1N",
-      "receiver_locator": "IN73BM",
-      "snr_db": "-18",
-      "distance_km": 453.2
-    }
-  ],
+  "bands": {},
+  "examples": [],
   "content_type": "text/xml; charset=utf-8",
   "http_attempts": 1,
-  "upstream_report_count": 3,
-  "accepted_report_count": 3,
+  "upstream_report_count": 0,
+  "accepted_report_count": 0,
   "scope_summary": {
     "exact_in91po_report_count": 0,
-    "regional_in91_report_count": 3,
+    "regional_in91_report_count": 0,
     "preferred_scope": "regional_IN91",
     "exact_in91po_bands": {}
   },
   "rejected_report_counts": {},
-  "upstream_grid_filter_honored": true,
+  "upstream_grid_filter_honored": false,
   "upstream_filter_note": "Grid query may match either sender or receiver in IN91; strict local post-filter remains mandatory.",
-  "weight_recommendation": 1,
-  "limitation": null
+  "weight_recommendation": 0,
+  "limitation": "No local IN91 amateur-HF reports found after strict filtering."
 }
