@@ -1,10 +1,10 @@
 {
   "source": "NOAA/SWPC compact summary",
-  "generated_at": "2026-12-27T22:31:55.541004+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-27T22:41:44.722127+00:00",
+  "status": "ok",
   "current": {
     "scales": {
-      "timestamp_utc": "2026-12-27T22:29:00+00:00",
+      "timestamp_utc": "2026-12-27T22:40:00+00:00",
       "R": {
         "Scale": "0",
         "Text": "none",
@@ -30,43 +30,57 @@
       "classification": "official 3-hour planetary Kp; estimated planetary A"
     },
     "geomagnetic_estimated_1m": {
-      "timestamp_utc": "2026-12-27T22:28:00+00:00",
-      "kp": 2.0,
-      "estimated_kp": 1.67,
-      "kp_code": "2M",
+      "timestamp_utc": "2026-12-27T22:38:00+00:00",
+      "kp": 1.0,
+      "estimated_kp": 1.33,
+      "kp_code": "1P",
       "classification": "estimated 1-minute Kp; auxiliary, not official 3-hour Kp"
     },
     "solar_wind": {
       "plasma": {
-        "timestamp_utc": "2026-12-27T22:25:00+00:00",
+        "timestamp_utc": "2026-12-27T22:36:00+00:00",
         "source": "SOLAR1",
-        "samples": 6,
+        "samples": 5,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "density_p_cm3": 1.565,
-        "speed_km_s": 407.9,
-        "temperature_k": 96539.0
+        "density_p_cm3": 1.81,
+        "speed_km_s": 412.8,
+        "temperature_k": 83438.0
       },
       "magnetic_field": {
-        "timestamp_utc": "2026-12-27T22:26:00+00:00",
+        "timestamp_utc": "2026-12-27T22:37:00+00:00",
         "source": "SOLAR1",
         "samples": 6,
         "overall_quality": 0,
         "selection": "active=true, overall_quality=0, median of up to 5 minutes",
-        "bx_gsm_nt": -3.325,
-        "by_gsm_nt": 1.855,
-        "bz_gsm_nt": -2.315,
-        "bt_nt": 4.565
+        "bx_gsm_nt": -2.015,
+        "by_gsm_nt": 3.38,
+        "bz_gsm_nt": -2.47,
+        "bt_nt": 4.675
       },
       "plasma_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_wind_1m.json",
       "mag_url_used": "https://services.swpc.noaa.gov/json/rtsw/rtsw_mag_1m.json"
     },
+    "xray": {
+      "timestamp_utc": "2026-12-27T22:38:00+00:00",
+      "flux_w_m2": 3.9803475715416425e-07,
+      "class": "B4.0",
+      "energy": "0.1-0.8nm",
+      "satellite": 18
+    },
     "protons": {
-      "timestamp_utc": "2026-12-27T22:20:00+00:00",
-      "flux": 0.2446480095386505,
+      "timestamp_utc": "2026-12-27T22:30:00+00:00",
+      "flux": 0.35811278223991394,
       "energy": ">=10 MeV",
       "units": null,
       "satellite": 18
+    },
+    "electrons": {
+      "timestamp_utc": "2026-12-27T22:30:00+00:00",
+      "flux": 2149.23193359375,
+      "energy": ">=2 MeV",
+      "units": null,
+      "satellite": 19
     },
     "solar_flux": {
       "timestamp_utc": "2026-12-27T20:00:00+00:00",
@@ -88,7 +102,7 @@
     "scales": {
       "1": {
         "DateStamp": "2026-12-27",
-        "TimeStamp": "22:29:00",
+        "TimeStamp": "22:40:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -147,7 +161,7 @@
   },
   "drap": {
     "status": "parsed",
-    "timestamp_utc": "2026-12-27T22:27:00+00:00",
+    "timestamp_utc": "2026-12-27T22:37:00+00:00",
     "metric": "highest frequency affected by at least 1 dB of D-region absorption",
     "units": "MHz",
     "grid": {
@@ -245,9 +259,9 @@
     "kp_estimated_1m": true,
     "solar_wind": true,
     "magnetic_field": true,
-    "xray": false,
+    "xray": true,
     "protons": true,
-    "electrons": false,
+    "electrons": true,
     "solar_flux": true,
     "sunspots": true,
     "drap": true
@@ -262,7 +276,5 @@
     "sunspots",
     "xray"
   ],
-  "missing_required_sections": [
-    "xray"
-  ]
+  "missing_required_sections": []
 }
