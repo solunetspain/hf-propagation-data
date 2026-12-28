@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-28T09:12:06.943174+00:00",
+  "generated_at": "2026-12-28T09:21:44.336166+00:00",
   "status": "ok",
   "errors": [
-    "AEMET rayos: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte",
-    "Galicia: <urlopen error _ssl.c:994: The handshake operation timed out>"
+    "AEMET rayos: HTTP Error 429: Too Many Requests"
   ],
   "validation": {
     "model_response_received": true,
@@ -15,8 +14,7 @@
       "status": "ok"
     },
     "Galicia": {
-      "status": "error",
-      "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+      "status": "ok"
     },
     "Cantabrico": {
       "status": "ok"
@@ -39,6 +37,6 @@
   },
   "aemet_lightning": {
     "status": "error",
-    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 6: invalid start byte"
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
 }
