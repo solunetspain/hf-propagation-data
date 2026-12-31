@@ -1,42 +1,58 @@
 {
-  "generated_at": "2026-12-31T20:31:50.408104+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-31T20:41:55.839034+00:00",
+  "status": "error",
   "errors": [
-    "AEMET rayos: The read operation timed out"
+    "AEMET rayos: HTTP Error 502: Bad Gateway",
+    "IN91PO: HTTP Error 429: Too Many Requests",
+    "Galicia: HTTP Error 429: Too Many Requests",
+    "Cantabrico: HTTP Error 429: Too Many Requests",
+    "Centro: HTTP Error 429: Too Many Requests",
+    "Mediterraneo: HTTP Error 429: Too Many Requests",
+    "Andalucia: HTTP Error 429: Too Many Requests",
+    "Baleares: HTTP Error 429: Too Many Requests",
+    "Canarias: HTTP Error 429: Too Many Requests"
   ],
   "validation": {
-    "model_response_received": true,
+    "model_response_received": false,
     "current_and_forecast_separated": true,
     "direct_lightning_observations_obtained": false
   },
   "points": {
     "IN91PO": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Galicia": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Cantabrico": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Centro": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Mediterraneo": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Andalucia": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Baleares": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     "Canarias": {
-      "status": "ok"
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     }
   },
   "aemet_lightning": {
     "status": "error",
-    "error": "TimeoutError: The read operation timed out"
+    "error": "HTTPError: HTTP Error 502: Bad Gateway"
   }
 }
