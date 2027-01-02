@@ -1,6 +1,6 @@
 {
   "source": "Open-Meteo model-based QRN risk plus optional AEMET lightning observations",
-  "generated_at": "2027-01-02T10:01:59.036544+00:00",
+  "generated_at": "2027-01-02T10:12:05.094215+00:00",
   "status": "ok",
   "classification": "Modelled thunderstorm/QRN risk, not direct lightning detection. Current conditions and six-hour forecast are reported separately.",
   "direct_lightning_detection_validated": false,
@@ -25,8 +25,8 @@
           "time": "2027-01-02T10:00",
           "interval": 900,
           "weather_code": 61,
-          "precipitation": 0.08,
-          "rain": 0.08,
+          "precipitation": 0.03,
+          "rain": 0.03,
           "showers": 0.0
         }
       },
@@ -65,9 +65,9 @@
           "time": "2027-01-02T10:00",
           "interval": 900,
           "weather_code": 80,
-          "precipitation": 0.13,
-          "rain": 0.0,
-          "showers": 0.13
+          "precipitation": 0.25,
+          "rain": 0.05,
+          "showers": 0.23
         }
       },
       "forecast_6h": {
@@ -192,7 +192,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 0.0,
+        "max_cape_j_kg": 10.0,
         "max_precipitation_probability": 0,
         "reasons": [],
         "times": [
@@ -230,7 +230,7 @@
         "risk": "bajo",
         "score": 0,
         "thunderstorm_code_present": false,
-        "max_cape_j_kg": 0.0,
+        "max_cape_j_kg": 10.0,
         "max_precipitation_probability": 3,
         "reasons": [],
         "times": [
@@ -259,8 +259,8 @@
           "time": "2027-01-02T10:00",
           "interval": 900,
           "weather_code": 61,
-          "precipitation": 0.1,
-          "rain": 0.1,
+          "precipitation": 0.05,
+          "rain": 0.05,
           "showers": 0.0
         }
       },
@@ -324,6 +324,6 @@
   },
   "aemet_lightning": {
     "status": "error",
-    "error": "HTTPError: HTTP Error 502: Bad Gateway"
+    "error": "TimeoutError: The read operation timed out"
   }
 }
